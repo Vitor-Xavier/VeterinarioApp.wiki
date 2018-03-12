@@ -1,7 +1,6 @@
 VetApp
 
-
-
+![Logo](VeterinarioApp/Images/image6.png)
 
 ExuCodeiro Team
 Cristiane Moraes
