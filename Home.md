@@ -3,15 +3,23 @@ VetApp
 ![Logo](VeterinarioApp/Images/image6.png)
 
 ExuCodeiro Team
+
 Cristiane Moraes
+
 Fernando Marchetti
+
 Flavio Matioli
+
 Paulo Mello
+
 Vitor Xavier
+
 Funcionalidade do Projeto
+
 Este projeto foi desenvolvido com o objetivo de facilitar a localização e agilizar o atendimento ao usuário em caso de uma emergência veterinária, demostrantando os veterinários mais próximos e disponíveis para contato. 
 
 Diagramas de Casos de Uso
+
 Localização de Veterinário
 
 Inicializado o aplicativo será iniciada a procura por sinal de GPS para exibir a lista de veterinários próximos.
@@ -40,6 +48,7 @@ Depois de logado veterinário terá mais opções como consultar os agendamentos
 
 
 Descrição das Funcionalidades (Usuário)
+
 Tela Inicial, exibindo a lista de Veterinários próximos, o indicador verde indica a disponibilidade atual do profissional listado. Também é possível selecionar o mapa para verificar a sua localização atual. 
 
 Ao Selecionar um profissional é possível obter algumas informações sobre ele assim como o mapa e endereço para estabelecer uma rota para o consultório.
@@ -60,6 +69,7 @@ Ao selecionar “Entrar” é apresentada a tela de logon, caso não possua cada
 Depois de realizado o cadastro, através do menu lateral/ Perfil o usuário poderá cadastrar o seu pet. 
 
 Descrição das Funcionalidades (Profissional)
+
 Ao selecionar “Entrar” é apresentada a tela de logon, caso não possua cadastro segurando o botão de (+), será possível se cadastrar.
 
 
@@ -75,5 +85,6 @@ Na seção consulta de um profissional, é possível verificar as consultas agen
 
 
 Sobre o aplicativo (Informações)
+
 Nesta tela são apresentadas ferramentas utilizadas para o desenvolvimento da aplicação, nome do time de desenvolvedores, e local publico de armazenamento do código fonte.
 
